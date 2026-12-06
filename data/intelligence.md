@@ -1,5 +1,5 @@
 # ITD Tool Discovery Intelligence
-Last scan: 2026-12-05T11:07:00+00:00
+Last scan: 2026-12-06T10:48:19+00:00
 
 **Candidates only. None are verified free, safe, installed, or compatible.**
 
@@ -7,47 +7,45 @@ Last scan: 2026-12-05T11:07:00+00:00
 
 | Repo | Stars | Measured growth/day | Domains | Risk flags |
 |---|---:|---:|---|---|
-| [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 5936 | 355.0 | ai-ml | not audited |
-| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 6552 | 602.0 | coding-agents, ai-ml, mcp | not audited |
-| [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | 14192 | 665.0 | coding-agents, ai-ml, mcp | not audited |
-| [Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool) | 7320 | 140.0 | general | not audited |
-| [krisgfx9/Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) | 6283 | 104.0 | ai-ml | not audited |
-| [nexu-io/opengame](https://github.com/nexu-io/opengame) | 5580 | 325.0 | 3d-cinematic, coding-agents, ai-ml, mcp | not audited |
-| [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver) | 6787 | 416.0 | general | not audited |
-| [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | 8468 | 2959.0 | 3d-cinematic, ui-web, coding-agents, ai-ml | not audited |
+| [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 6218 | 282.0 | ai-ml | not audited |
+| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 6724 | 172.0 | coding-agents, ai-ml, mcp | not audited |
+| [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | 14510 | 318.0 | coding-agents, ai-ml, mcp | not audited |
+| [krisgfx9/Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) | 6362 | 79.0 | ai-ml | not audited |
+| [nexu-io/opengame](https://github.com/nexu-io/opengame) | 5733 | 153.0 | 3d-cinematic, coding-agents, ai-ml, mcp | not audited |
+| [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver) | 7172 | 385.0 | general | not audited |
+| [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | 10570 | 2102.0 | 3d-cinematic, ui-web, coding-agents, ai-ml | not audited |
+| [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) | 8607 | 104.0 | ai-ml | LICENSE_NOT_VERIFIED |
 
 ## rising
 
 | Repo | Stars | Measured growth/day | Domains | Risk flags |
 |---|---:|---:|---|---|
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 316777 | 734.0 | coding-agents, research-crawling, ai-ml, security | not audited |
-| [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | 31684 | 65.0 | 3d-cinematic, ui-web, coding-agents, ai-ml | not audited |
-| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | 64480 | 426.0 | coding-agents | not audited |
-| [browser-use/browser-use](https://github.com/browser-use/browser-use) | 122787 | 72.0 | coding-agents, automation, research-crawling, ai-ml | not audited |
-| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 60770 | 381.0 | coding-agents, automation, mcp | not audited |
-| [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) | 26346 | 186.0 | ui-web, coding-agents, automation, ai-ml | not audited |
-| [CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser) | 35444 | 73.0 | coding-agents, automation, research-crawling, ai-ml | not audited |
-| [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | 108105 | 228.0 | automation, research-crawling, ai-ml, mcp | not audited |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 317335 | 558.0 | coding-agents, research-crawling, ai-ml, security | not audited |
+| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | 64774 | 294.0 | coding-agents | not audited |
+| [browser-use/browser-use](https://github.com/browser-use/browser-use) | 122857 | 70.0 | coding-agents, automation, research-crawling, ai-ml | not audited |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 61152 | 382.0 | coding-agents, automation, mcp | not audited |
+| [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) | 26435 | 89.0 | ui-web, coding-agents, automation, ai-ml | not audited |
+| [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | 108232 | 127.0 | automation, research-crawling, ai-ml, mcp | not audited |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 291413 | 302.0 | coding-agents, ai-ml | not audited |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 205639 | 536.0 | coding-agents, ai-ml | not audited |
 
 ## established
 
 | Repo | Stars | Measured growth/day | Domains | Risk flags |
 |---|---:|---:|---|---|
-| [cypress-io/cypress](https://github.com/cypress-io/cypress) | 51076 | 4.0 | ui-web, automation, ai-ml, mcp | not audited |
-| [semantica-agi/semantica](https://github.com/semantica-agi/semantica) | 14958 | 4.0 | coding-agents, research-crawling, ai-ml | not audited |
-| [modelcontextprotocol/java-sdk](https://github.com/modelcontextprotocol/java-sdk) | 3784 | 2.5 | ai-ml, mcp | not audited |
-| [puppeteer/puppeteer](https://github.com/puppeteer/puppeteer) | 95941 | 2.0 | automation | not audited |
-| [abseil/abseil-cpp](https://github.com/abseil/abseil-cpp) | 18225 | 1.0 | general | not audited |
-| [argoproj/argo-workflows](https://github.com/argoproj/argo-workflows) | 17139 | 1.0 | automation, ai-ml, devops | not audited |
-| [vasturiano/3d-force-graph](https://github.com/vasturiano/3d-force-graph) | 6628 | 1.0 | 3d-cinematic | not audited |
-| [aui-framework/aui](https://github.com/aui-framework/aui) | 613 | 1.0 | ui-web | not audited |
+| [apache/airflow](https://github.com/apache/airflow) | 47851 | 4.0 | automation, data-excel, ai-ml, mcp | not audited |
+| [cypress-io/cypress](https://github.com/cypress-io/cypress) | 51080 | 4.0 | ui-web, automation, ai-ml, mcp | not audited |
+| [PrefectHQ/prefect](https://github.com/PrefectHQ/prefect) | 24291 | 4.0 | ui-web, automation, ai-ml | not audited |
+| [romkatv/powerlevel10k](https://github.com/romkatv/powerlevel10k) | 55432 | 3.5 | general | not audited |
+| [alibaba/page-agent](https://github.com/alibaba/page-agent) | 29791 | 3.0 | ui-web, coding-agents, automation, ai-ml | not audited |
+| [pmndrs/drei](https://github.com/pmndrs/drei) | 10239 | 3.0 | 3d-cinematic, ui-web | not audited |
+| [semantica-agi/semantica](https://github.com/semantica-agi/semantica) | 14961 | 3.0 | coding-agents, research-crawling, ai-ml | not audited |
+| [pshenok/server-survival](https://github.com/pshenok/server-survival) | 6534 | 2.0 | 3d-cinematic, ui-web, devops | not audited |
 
 ## watchlist
 
 | Repo | Stars | Measured growth/day | Domains | Risk flags |
 |---|---:|---:|---|---|
-| [cmiscm/leonsans](https://github.com/cmiscm/leonsans) | 10181 | 1.0 | general | MAINTENANCE_UNVERIFIED_OR_STALE |
-| [ardov/huetone](https://github.com/ardov/huetone) | 461 | 0.0 | general | MAINTENANCE_UNVERIFIED_OR_STALE |
-| [n1trux/awesome-donations](https://github.com/n1trux/awesome-donations) | 47 | 0.0 | general | MAINTENANCE_UNVERIFIED_OR_STALE |
-| [aishalih/sfwin](https://github.com/aishalih/sfwin) | 1281 | 0.0 | ai-ml | LICENSE_NOT_VERIFIED, MAINTENANCE_UNVERIFIED_OR_STALE |
+| [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | 263955 | 270.0 | ui-web, research-crawling, security, devops | MAINTENANCE_UNVERIFIED_OR_STALE |
+| [dypsilon/frontend-dev-bookmarks](https://github.com/dypsilon/frontend-dev-bookmarks) | 48001 | 9.33 | ui-web | LICENSE_NOT_VERIFIED, MAINTENANCE_UNVERIFIED_OR_STALE |
 
